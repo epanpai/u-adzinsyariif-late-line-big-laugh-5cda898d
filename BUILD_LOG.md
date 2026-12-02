@@ -33,4 +33,20 @@ actually hear it; reads like a real message, not a joke built for a contest.
 
 ## Checks / quota / submit
 
-(TODO — diisi saat dijalankan)
+- Kuota (2 Des 23:41 WIB): can_submit TRUE, entries_made 0, day cap 5 tersisa 5
+  (limit 50 tersisa 50), hard limit 40 tersisa 40. Blind round slot tersedia
+  s/d 2026-12-02T22:44:44Z (3 Des 05:44 WIB). Entry fee null (gratis).
+- Repo dibuat setelah buka (buka 23:04 WIB; repo dibuat ~23:42 WIB), commit
+  682f3573e2575653aeae48cf4bf64668469c270a, push ke main.
+- Bundle v1: ~/workspace/makefun/submit/u-adzinsyariif-late-line-big-laugh-5cda898d-transcripts-v1.tar.gz
+  (570.076 byte, sha256 af6135b317b2e9667eeb2684a828d57ef02bfddf6caf296ef90fb6a544ec7f2a).
+  Flag bundle: --prompt-file submit/late-line-prompt.txt ("buat screening kalo
+  ada bounty yang baru langsung eksekusi", origin scheduled, via "cron
+  makefun-bounty-screening tiap 5 menit") --mcp none --provider meta
+  --model muse-spark-1.3 --effort default. Bundle menemukan 18 sesi muse-app
+  (termasuk sesi builder 235bb05f-1c65-4e80-a40f-d9647d11f4b9 dan sesi parent
+  db9efa3a-6952-4288-bca7-ee2ad108d2e0); sesi lama sebelum buka dibiarkan
+  keluar (benar — thinking_in_window).
+- STATUS: 0 usage rows terpasang di bundle v1 (wajar — row usage Muse baru
+  ditulis setelah turn builder selesai). Langkah parent: SELECT usage,
+  re-bundle v2 dengan --muse-usage, re-check, lalu submit (lihat bawah).
